@@ -49306,7 +49306,7 @@
     },
     {
       "brc": "CBI",
-      "title": "assemblies",
+      "title": "Haplotype-Resolved Assemblies for 44 Populus trichocarpa Genotypes",
       "description": "Release files for 88 haplotype assemblies (44 genotypes) from Hudson Alpha / JGI.&nbsp; These can also be found at the DOE Joint Genome Institute via Proposal 506486.",
       "abstract": "Release files for 88 haplotype assemblies (44 genotypes) from Hudson Alpha / JGI.&nbsp; These can also be found at the DOE Joint Genome Institute via Proposal 506486.",
       "date": "2026-10-01",
@@ -49329,119 +49329,206 @@
       "creator": [
         {
           "name": "Doug Hyatt",
-          "primaryContact": true
+          "primaryContact": true,
+          "individual_roles": [
+            "FirstAuthor"
+          ]
         },
         {
           "name": "Mallory Morgan",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Hari Chhetri",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Chanaka R. Abeyratne",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Manesh Shah",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Annie Furches",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "David Kainer",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Michael Garvin",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Sara Jawdy",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Tao Yao",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Miaomiao Li",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Jin-Gui Chen",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Posy E. Busby",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Kerrie Barry",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Chris Daum",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Yuko Yoshinaga",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Anna Lipzen",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Jie Guo",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Jeremy Schmutz",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Jerry Jenkins",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "John Lovell",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Chris Plott",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Lori Beth Boston",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Jenell Webber",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Jane Grimwood",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Jayson Talag",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Shanmugam Rajasekar",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Gerald A. Tuskan",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Daniel Jacobson.",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         }
       ],
       "funding": [
@@ -49489,7 +49576,7 @@
     },
     {
       "brc": "CBI",
-      "title": "Long_Reads",
+      "title": "PacBio HiFi Reads for 44 Populus trichocarpa Genotypes",
       "description": "PacBio Hifi CCS reads for 44Populus trichocarpagenotypes.Release files for 44 PacBio fastq files from Hudson Alpha / JGI, with the genotype ID prepended to the filename.&nbsp; These files can also be found at the DOE Joint Genome Institute via Proposal 506486.",
       "abstract": "PacBio Hifi CCS reads for 44Populus trichocarpagenotypes.Release files for 44 PacBio fastq files from Hudson Alpha / JGI, with the genotype ID prepended to the filename.&nbsp; These files can also be found at the DOE Joint Genome Institute via Proposal 506486.",
       "date": "2026-10-05",
@@ -49514,119 +49601,206 @@
       "creator": [
         {
           "name": "Doug Hyatt",
-          "primaryContact": true
+          "primaryContact": true,
+          "individual_roles": [
+            "FirstAuthor"
+          ]
         },
         {
           "name": "Mallory Morgan",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Hari Chhetri",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Chanaka R. Abeyratne",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Manesh Shah",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Annie Furches",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "David Kainer",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Michael Garvin",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Sara Jawdy",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Tao Yao",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Miaomiao Li",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Jin-Gui Chen",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Posy E. Busby",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Kerrie Barry",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Chris Daum",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Yuko Yoshinaga",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Anna Lipzen",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Jie Guo",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Jeremy Schmutz",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Jerry Jenkins",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "John Lovell",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Chris Plott",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Lori Beth Boston",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Jenell Webber",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Jane Grimwood",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Jayson Talag",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Shanmugam Rajasekar",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Gerald A. Tuskan",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Daniel Jacobson.",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         }
       ],
       "funding": [
@@ -50197,6 +50371,94 @@
         {
           "scientificName": "Acetivibrio thermocellus",
           "NCBITaxID": 1515
+        }
+      ]
+    },
+    {
+      "brc": "CBI",
+      "title": "Short-read resequencing alignments of 1,492 Populus trichocarpa genotypes to the Nisqually-1 v4.1 reference genome.",
+      "description": "This dataset contains Illumina paired-end whole-genome resequencing reads from 1,492Populus trichocarpa(black cottonwood) genotypes, aligned to the Nisqually-1 v4.1 reference genome. The genotypes come from natural populations spanning the species' range from British Columbia to northern California. Reads were adapter-trimmed and quality-filtered with BBDuk and aligned with BWA-MEM (-M); PCR duplicates were then marked with Picard. Eight samples were removed after alignment quality control. Median mean coverage of the 1,492 retained samples is 32.7\u00d7 (range 13.1\u2013132.6\u00d7). Each genotype has one coordinate-sorted BAM file and its index, named by genotype ID. Read-group library (LB) tags carry the JGI library codes, which link each alignment to its raw reads.",
+      "abstract": "This dataset contains Illumina paired-end whole-genome resequencing reads from 1,492Populus trichocarpa(black cottonwood) genotypes, aligned to the Nisqually-1 v4.1 reference genome. The genotypes come from natural populations spanning the species' range from British Columbia to northern California. Reads were adapter-trimmed and quality-filtered with BBDuk and aligned with BWA-MEM (-M); PCR duplicates were then marked with Picard. Eight samples were removed after alignment quality control. Median mean coverage of the 1,492 retained samples is 32.7\u00d7 (range 13.1\u2013132.6\u00d7). Each genotype has one coordinate-sorted BAM file and its index, named by genotype ID. Read-group library (LB) tags carry the JGI library codes, which link each alignment to its raw reads.",
+      "date": "2026-12-01",
+      "identifier": "https://www.osti.gov/biblio/17430762",
+      "bibliographicCitation": "https://doi.org/10.25983/CBI/17430762",
+      "keywords": [
+        "poplar",
+        "populus",
+        "populus trichocarpa",
+        "alignments",
+        "illumina",
+        "bam files",
+        "CBI"
+      ],
+      "topic": [
+        "Unknown"
+      ],
+      "country_publication_code": "US",
+      "creator": [
+        {
+          "name": "Doug Hyatt",
+          "primaryContact": true,
+          "individual_roles": [
+            "FirstAuthor"
+          ]
+        },
+        {
+          "name": "David Kainer",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "and Daniel Jacobson",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        }
+      ],
+      "funding": [
+        {
+          "fundingOrganization": {
+            "organizationName": "USDOE Office of Science (SC), Biological and Environmental Research (BER)"
+          },
+          "awardNumber": "AC05-00OR22725"
+        }
+      ],
+      "relatedItem": [],
+      "media": [
+        {
+          "media_id": 3721780,
+          "revision": 1,
+          "osti_id": 17430762,
+          "media_title": "",
+          "media_source": "ELINK_2_API",
+          "date_added": "2026-12-01T13:08:11.464+00:00",
+          "date_updated": "2026-12-01T13:08:11.683+00:00",
+          "files": [
+            {
+              "media_file_id": 14518628,
+              "media_id": 3721780,
+              "revision": 1,
+              "media_type": "O",
+              "url": "https://labkey.ornl.gov/labkey/CBI/Jacobson/PUBLIC_DATA/poplar_pangenome/illumina_bams/project-begin.view?wizard=true",
+              "date_file_added": "2026-12-01T13:08:11.509+00:00",
+              "date_file_updated": "2026-12-01T13:08:11.676+00:00"
+            }
+          ]
+        }
+      ],
+      "dataset_url": "https://labkey.ornl.gov/labkey/CBI/Jacobson/PUBLIC_DATA/poplar_pangenome/illumina_bams/project-begin.view?wizard=true",
+      "active": true,
+      "species": [
+        {
+          "scientificName": "Populus",
+          "NCBITaxID": 3689
+        },
+        {
+          "scientificName": "Populus trichocarpa",
+          "NCBITaxID": 3694
         }
       ]
     }
