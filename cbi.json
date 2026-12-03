@@ -1,5 +1,5 @@
 {
-  "schema_version": "0.2.3",
+  "schema_version": "0.2.4",
   "datasets": [
     {
       "brc": "CBI",
@@ -664,6 +664,9 @@
       "volume": "7",
       "publisher_information": "Nature Publishing Group",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "R. H. [Oak Ridge National Lab. (ORNL),Oak Ridge,TN (United States). Quantum Information Science,Computational Sciences and Engineering Division. BioEnergy Science Center (BESC). Biosciences Division; Univ. of Tennessee,Knoxville,TN (United States). Dept. of Chemical and Biomolecular Engineering] Farahi",
@@ -727,6 +730,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1346628",
       "active": false
     },
@@ -923,6 +927,9 @@
       "volume": "2",
       "publisher_information": "Wiley",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Mi [Oak Ridge National Lab. (ORNL),Oak Ridge,TN (United States). BioEnergy Science Center (BESC),Biosciences Division; Oak Ridge National Lab. (ORNL),Oak Ridge,TN (United States). Joint Institute for Biological Sciences (JICS)] Li",
@@ -960,6 +967,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1356916",
       "active": false
     },
@@ -1806,6 +1814,9 @@
       "volume": "45",
       "publisher_information": "Elsevier",
       "country_publication_code": "GB",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Christopher T. Straub",
@@ -1855,6 +1866,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1416770",
       "active": false
     },
@@ -3103,6 +3115,9 @@
       "volume": "8",
       "publisher_information": "Genetics Society of America",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Anthony C. [Oak Ridge National Lab. (ORNL),Oak Ridge,TN (United States). Biosciences Division. BioEnergy Science Center] Bryan",
@@ -3203,6 +3218,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1468119",
       "active": false,
       "species": [
@@ -3239,6 +3255,9 @@
       "volume": "13",
       "publisher_information": "Public Library of Science",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Gerald A. [Oak Ridge National Lab. (ORNL),Oak Ridge,TN (United States). Plant Systems Biology Group. Biosciences Division] Tuskan",
@@ -3358,6 +3377,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1468129",
       "active": false,
       "species": [
@@ -3393,6 +3413,9 @@
       "volume": "3",
       "publisher_information": "Wiley",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Seokwon [Georgia Inst. of Technology,Atlanta,GA (United States). School of Chemistry and Biochemistry; Oak Ridge National Lab. (ORNL),Oak Ridge,TN (United States). BioEnergy Science Center. Center for Bioenergy Innovation] Jung",
@@ -3458,6 +3481,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1468139",
       "active": false
     },
@@ -3946,6 +3970,9 @@
       "volume": "7",
       "publisher_information": "American Society for Microbiology",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Caleb [Department of Chemical and Biomolecular Engineering,The University of Tennessee,Knoxville,Tennessee,USA] Walker",
@@ -4058,6 +4085,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1474011",
       "active": false
     },
@@ -4453,6 +4481,9 @@
       "volume": "75",
       "publisher_information": "Elsevier",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Wayne [Oak Ridge National Lab. (ORNL),Oak Ridge,TN (United States)] (ORCID:000000034771998X) Joubert",
@@ -4495,6 +4526,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1474712",
       "active": false
     },
@@ -4971,6 +5003,9 @@
       "volume": "9",
       "publisher_information": "Frontiers Research Foundation",
       "country_publication_code": "Switzerland",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Gerald A. Tuskan",
@@ -5125,6 +5160,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1487165",
       "active": false
     },
@@ -5236,6 +5272,9 @@
       "volume": "8",
       "publisher_information": "American Society for Microbiology",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "E. Anne [Biosciences Division,Oak Ridge National Laboratory,Oak Ridge,Tennessee,USA] Hatmaker",
@@ -5299,6 +5338,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1491049",
       "active": false
     },
@@ -5334,6 +5374,9 @@
       "volume": "11",
       "publisher_information": "Wiley-Blackwell",
       "country_publication_code": "GB",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "John [Institute of Biological,Environmental and Rural Sciences Aberystwyth University Aberystwyth UK] (ORCID:0000000164775452) Clifton\u2010Brown",
@@ -5766,6 +5809,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1494155",
       "active": false,
       "species": [
@@ -6063,6 +6107,9 @@
       "volume": "12",
       "publisher_information": "BioMed Central",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Amaranta [Weizmann Inst. of Science,Rehovot (Israel). Dept. of Biomolecular Sciences] Kahn",
@@ -6157,6 +6204,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1502788",
       "active": false,
       "species": [
@@ -6428,6 +6476,9 @@
       "volume": "6",
       "publisher_information": "American Chemical Society (ACS)",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Xianzhi [Univ. of Tennessee,Knoxville,TN (United States)] (ORCID:0000000343033403) Meng",
@@ -6500,6 +6551,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1513423",
       "active": false
     },
@@ -6527,6 +6579,9 @@
       "volume": "9",
       "publisher_information": "Nature Publishing Group",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Akhil [Pennsylvania State Univ.,University Park,PA (United States). The Huck Institutes of the Life Sciences; None] Kumar",
@@ -6569,6 +6624,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1526279",
       "active": false
     },
@@ -6598,6 +6654,9 @@
       "volume": "16",
       "publisher_information": "Nature Publishing Group",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Karsten [Univ. of California,San Diego,CA (United States); Lawrence Berkeley National Laboratory] Zengler",
@@ -6760,6 +6819,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1526983",
       "active": false,
       "has_related_ids": [
@@ -6790,6 +6850,9 @@
       "volume": "116",
       "publisher_information": "Proceedings of the National Academy of Sciences",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Melodie M. [Department of Chemistry and Biochemistry,Montana State University,Bozeman,MT 59717,] Machovina",
@@ -6940,6 +7003,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1529168",
       "active": false,
       "species": [
@@ -7220,6 +7284,9 @@
       "volume": "10",
       "publisher_information": "Frontiers",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Deborah [Univ. of Tennessee,Knoxville,TN (United States); Oak Ridge National Lab. (ORNL),Oak Ridge,TN (United States)] (ORCID:0000000349795871) Weighill",
@@ -7292,6 +7359,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1542248",
       "active": false
     },
@@ -7322,6 +7390,9 @@
       "volume": "12",
       "publisher_information": "BioMed Central",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Jonas A. [Swedish Univ. of Agricultural Sciences,Uppsala (Sweden)] Ohlsson",
@@ -7387,6 +7458,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1542755",
       "active": false,
       "species": [
@@ -7579,6 +7651,9 @@
       "volume": "7",
       "publisher_information": "SSPA - American Society for Microbiology",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Kaela B. [Oak Ridge National Lab. (ORNL),Oak Ridge,TN (United States)] O\u2019Dell",
@@ -7628,6 +7703,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1545196",
       "active": false
     },
@@ -7790,6 +7866,9 @@
       "volume": "21",
       "publisher_information": "Royal Society of Chemistry",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Jinhua [Donghua Univ.,Shanghai (China); Univ. of Tennessee,Knoxville,TN (United States)] (ORCID:0000000162676426) Ding",
@@ -7853,6 +7932,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1545200",
       "active": false
     },
@@ -8247,6 +8327,9 @@
       "journal_name": "Frontiers in Genetics",
       "volume": "10",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Deborah A. [Oak Ridge National Lab. (ORNL),Oak Ridge,TN (United States)] (ORCID:0000000349795871) Weighill",
@@ -8354,6 +8437,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1559645",
       "active": false
     },
@@ -8688,6 +8772,9 @@
       "volume": "15",
       "publisher_information": "Nature Publishing Group",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Junyoung O. [Univ. of California,Los Angeles,CA (United States); Princeton Univ.,NJ (United States); CABBI] (ORCID:0000000198698993) Park",
@@ -8781,6 +8868,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1570470",
       "active": false
     },
@@ -8809,6 +8897,9 @@
       "volume": "116",
       "publisher_information": "National Academy of Sciences",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Josh V. [National Renewable Energy Lab. (NREL),Golden,CO (United States)] (ORCID:0000000331396469) Vermaas",
@@ -8879,6 +8970,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1574194",
       "active": false,
       "has_related_ids": [
@@ -9286,6 +9378,9 @@
       "volume": "26",
       "publisher_information": "Wiley-Blackwell",
       "country_publication_code": "GB",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Leonardo A. [School of Agricultural Engineering (FEAGRI) University of Campinas Campinas Brazil,Department of Crop Production Ecology Swedish University of Agricultural Sciences Uppsala Sweden] Monteiro",
@@ -9400,6 +9495,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1581018",
       "active": false
     },
@@ -9671,6 +9767,9 @@
       "volume": "61",
       "publisher_information": "Elsevier",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Jong-Won [Univ. of Tennessee,Knoxville,TN (United States); Oak Ridge National Lab. (ORNL),Oak Ridge,TN (United States); University of Tennessee Knoxville] Lee",
@@ -9694,6 +9793,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1598473",
       "active": false,
       "species": [
@@ -9844,6 +9944,9 @@
       "volume": "287",
       "publisher_information": "Federation of European Biochemical Societies",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Amaranta [Weizmann Inst. of Science,Rehovot (Israel)] (ORCID:0000000185167296) Kahn",
@@ -9916,6 +10019,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1602688",
       "active": false,
       "species": [
@@ -11262,6 +11366,9 @@
       "volume": "10",
       "publisher_information": "Springer Science + Business Media",
       "country_publication_code": "Netherlands",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Chelsea R. Johnson",
@@ -11351,6 +11458,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1618700",
       "active": false,
       "species": [
@@ -11387,6 +11495,9 @@
       "volume": "10",
       "publisher_information": "Springer Science + Business Media",
       "country_publication_code": "Netherlands",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Michael E. Himmel",
@@ -11506,6 +11617,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1618705",
       "active": false,
       "has_related_ids": [
@@ -12885,6 +12997,9 @@
       "volume": "1",
       "publisher_information": "Springer Science + Business Media",
       "country_publication_code": "Country unknown/Code not available",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Debolina Sarkar",
@@ -12908,6 +13023,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1618982",
       "active": false
     },
@@ -13345,6 +13461,9 @@
       "volume": "21",
       "publisher_information": "BioMed Central",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Ran [West Virginia Univ.,Morgantown,WV (United States); DOE/OSTI] Zhou",
@@ -13486,6 +13605,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1626951",
       "active": false,
       "species": [
@@ -13844,6 +13964,9 @@
       "volume": "5",
       "publisher_information": "Wiley",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Nathan [Univ. of Tennessee,Knoxville,TN (United States)] Bryant",
@@ -13881,6 +14004,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1631221",
       "active": false
     },
@@ -14083,6 +14207,9 @@
       "volume": "3",
       "publisher_information": "Elsevier",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Christopher W. Johnson",
@@ -14263,6 +14390,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1633922",
       "active": false,
       "has_related_ids": [
@@ -14519,6 +14647,9 @@
       "volume": "2020",
       "publisher_information": "AAAS",
       "country_publication_code": "India",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Haiwei [Biosciences Division,Oak Ridge National Laboratory,Oak Ridge,TN 37831,USA] (ORCID:0000000330636555) Lu",
@@ -14577,6 +14708,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1645173",
       "active": false
     },
@@ -15132,6 +15264,9 @@
       "journal_name": "Global Change Biology. Bioenergy",
       "publisher_information": "Wiley",
       "country_publication_code": "GB",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Danielle [Center for Advanced Bioenergy and Bioproducts Innovation University of Illinois at Champaign\u2010Urbana Urbana IL USA; Department of Forest,Rangeland,and Fire Sciences University of Idaho Moscow ID USA] (ORCID:0000000314143080) Berardi",
@@ -15221,6 +15356,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1650409",
       "active": false
     },
@@ -15246,6 +15382,9 @@
       "volume": "22",
       "publisher_information": "Royal Society of Chemistry",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Binling [Chinese Academy of Tropical Agricultural Sciences,Haikou (China). Haikou Experimental Station; Univ. of Kentucky,Lexington,KY (United States). Biosystems and Agricultural Engineering] (ORCID:0000000309967608) Ai",
@@ -15345,6 +15484,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1651282",
       "active": false
     },
@@ -15861,6 +16001,9 @@
       "volume": "60",
       "publisher_information": "Elsevier",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Mi [Univ. of Tennessee,Knoxville,TN (United States)] (ORCID:0000000175231266) Li",
@@ -15898,6 +16041,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1712708",
       "active": false
     },
@@ -15922,6 +16066,9 @@
       "volume": "14",
       "publisher_information": "Royal Society of Chemistry",
       "country_publication_code": "GB",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Mahdi M. [Department of Chemical Engineering and Department of Chemistry & Biochemistry,University of California,Santa Barbara,USA] (ORCID:0000000244121985) Abu-Omar",
@@ -16026,6 +16173,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1712788",
       "active": false,
       "has_related_ids": [
@@ -16368,6 +16516,9 @@
       "volume": "14",
       "publisher_information": "Wiley",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Xiaoyu [Washington State Univ.,Richland,WA (United States); Beihang Univ.,Beijing (China)] (ORCID:0000000183813338) Wu",
@@ -16438,6 +16589,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1737405",
       "active": false,
       "has_related_ids": [
@@ -16519,6 +16671,9 @@
       "volume": "25",
       "publisher_information": "MDPI",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Yifan [Brigham and Women's Hospital (Harvard Medical School),Boston,MA (United States)] Zheng",
@@ -16587,6 +16742,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1756330",
       "active": false
     },
@@ -18969,6 +19125,9 @@
       "volume": "10",
       "publisher_information": "American Society for Microbiology",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Lauren B. [Noble Research Institute,LLC,Ardmore,Oklahoma,USA] (ORCID:0000000260901199) Jones",
@@ -19048,6 +19207,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1787879",
       "active": false
     },
@@ -19661,6 +19821,9 @@
       "volume": "13",
       "publisher_information": "Wiley-Blackwell",
       "country_publication_code": "GB",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Madhu [Center for Advanced Bioenergy and Bioproducts Innovation (CABBI) University of Illinois at Urbana\u2010Champaign Urbana IL USA,Department of Agricultural and Consumer Economics University of Illinois at Urbana\u2010Champaign Urbana IL USA] (ORCID:0000000349944451) Khanna",
@@ -19759,6 +19922,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1811924",
       "active": false
     },
@@ -19882,6 +20046,9 @@
       "volume": "9",
       "publisher_information": "SSPA - American Society for Microbiology",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Dale [Oak Ridge National Lab. (ORNL),Oak Ridge,TN (United States)] (ORCID:0000000243217918) Pelletier",
@@ -19961,6 +20128,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1817454",
       "active": false
     },
@@ -20797,6 +20965,9 @@
       "volume": "5",
       "publisher_information": "American Chemical Society (ACS)",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Sai Venkatesh [Oak Ridge National Lab. (ORNL),Oak Ridge,TN (United States)] (ORCID:0000000179614176) Pingali",
@@ -20897,6 +21068,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1830153",
       "active": false,
       "species": [
@@ -20931,6 +21103,9 @@
       "volume": "13",
       "publisher_information": "Oxford University Press; Annals of Botany Company",
       "country_publication_code": "GB",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Anand [Noble Research Institute,LLC,Ardmore,OK 73401,USA] Seethepalli",
@@ -20982,6 +21157,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1830875",
       "active": false
     },
@@ -21014,6 +21190,9 @@
       "volume": "10",
       "publisher_information": "American Chemical Society",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Guoliang [Biosciences Division,Oak Ridge National Laboratory,Oak Ridge,Tennessee 37831,United States,The Center for Bioenergy Innovation,Oak Ridge National Laboratory,Oak Ridge,Tennessee 37831,United States] (ORCID:0000000265628769) Yuan",
@@ -21114,6 +21293,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1834653",
       "active": false,
       "species": [
@@ -21558,6 +21738,9 @@
       "volume": "347",
       "publisher_information": "Elsevier",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Zhi-Min [Inner Mongolia Univ.,Hohhot (China); Univ. of Tennessee,Knoxville,TN (United States)] Zhao",
@@ -21635,6 +21818,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1843678",
       "active": false,
       "species": [
@@ -21663,6 +21847,9 @@
       "volume": "5",
       "publisher_information": "Wiley Blackwell (John Wiley & Sons)",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Larry M. [Center for Bioenergy Innovation (CBI) Oak Ridge National Laboratory  Oak Ridge TN 37831 USA,Biosciences Division Oak Ridge National Laboratory  Oak Ridge TN 37831 USA] (ORCID:0000000219959479) York",
@@ -21852,6 +22039,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1844820",
       "active": false
     },
@@ -21877,6 +22065,9 @@
       "volume": "24",
       "publisher_information": "Royal Society of Chemistry",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Mi [Univ. of Tennessee,Knoxville,TN (United States). Center for Renewable Carbon] (ORCID:0000000175231266) Li",
@@ -21933,6 +22124,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1844862",
       "active": false
     },
@@ -22347,6 +22539,9 @@
       "volume": "69",
       "publisher_information": "Elsevier",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Jong-Won [Univ. of Tennessee,Knoxville,TN (United States); Oak Ridge National Lab. (ORNL),Oak Ridge,TN (United States)] Lee",
@@ -22370,6 +22565,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1847495",
       "active": false,
       "species": [
@@ -22467,6 +22663,9 @@
       "volume": "30",
       "publisher_information": "Elsevier",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "John I. [Pennsylvania State Univ.,University Park,PA (United States); Pennsylvania State Univ.,University Park,PA (United States)] Hendry",
@@ -22528,6 +22727,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1853171",
       "active": false
     },
@@ -22646,6 +22846,9 @@
       "volume": "84",
       "publisher_information": "Elsevier",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Wayne [Oak Ridge National Lab. (ORNL),Oak Ridge,TN (United States)] (ORCID:000000034771998X) Joubert",
@@ -22695,6 +22898,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1863326",
       "active": false
     },
@@ -22891,6 +23095,9 @@
       "volume": "13",
       "publisher_information": "Frontiers Research Foundation",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Igor [Univ. of Sao Paulo (Brazil); Synthetic and Systems Biology Center,S\u00e3o Paulo (Brazil)] Cesarino",
@@ -22938,6 +23145,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1868510",
       "active": false,
       "has_related_ids": [
@@ -23470,6 +23678,9 @@
       "volume": "12",
       "publisher_information": "Royal Society of Chemistry (RSC)",
       "country_publication_code": "GB",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Bhogeswararao [Center for Environmental Research Technology,Bourns College of Engineering,University of California Riverside,Riverside,California,92507,USA] (ORCID:0000000223200975) Seemala",
@@ -23493,6 +23704,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1874385",
       "active": false
     },
@@ -24076,6 +24288,9 @@
       "volume": "6",
       "publisher_information": "Elsevier - Cell Press",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Jun Hee [National Renewable Energy Lab. (NREL),Golden,CO (United States)] Jang",
@@ -24181,6 +24396,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1877363",
       "active": false,
       "has_related_ids": [
@@ -25066,6 +25282,9 @@
       "volume": "9",
       "publisher_information": "The Royal Society",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Richard A. [Texas A & M Univ.,College Station,TX (United States); Univ. of North Texas,Denton,TX (United States); OSTI] (ORCID:0000000183939408) Dixon",
@@ -25094,6 +25313,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1903900",
       "active": false
     },
@@ -25261,6 +25481,9 @@
       "volume": "2020",
       "publisher_information": "Elsevier",
       "country_publication_code": "India",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Xiaohan (ORCID:0000000152074210) Yang",
@@ -25557,6 +25780,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1909245",
       "active": false
     },
@@ -26248,6 +26472,9 @@
       "volume": "9",
       "publisher_information": "AAAS",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Joshua R. [Pacific Northwest National Lab. (PNNL),Richland,WA (United States). Biological Science Division] (ORCID:0000000347509640) Elmore",
@@ -26346,6 +26573,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1962851",
       "active": false,
       "has_related_ids": [
@@ -26512,6 +26740,9 @@
       "volume": "13",
       "publisher_information": "Royal Society of Chemistry (RSC)",
       "country_publication_code": "GB",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Yibing [School of Ecology and Environment,Inner Mongolia Key Laboratory of Environmental Pollution Control & Wastes Reuse,Inner Mongolia University,Hohhot 010021,China] Li",
@@ -26580,6 +26811,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1971280",
       "active": false
     },
@@ -26667,6 +26899,9 @@
       "volume": "12",
       "publisher_information": "MDPI",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Him K. [Univ. of Tennessee,Knoxville,TN (United States); Oak Ridge National Lab. (ORNL),Oak Ridge,TN (United States)] (ORCID:000000019686357X) Shrestha",
@@ -26725,6 +26960,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1973326",
       "active": false
     },
@@ -26817,6 +27053,9 @@
       "volume": "89",
       "publisher_information": "American Society for Microbiology",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Ryo [Nagaoka University of Technology (Japan)] (ORCID:0000000314786625) Kato",
@@ -26908,6 +27147,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1984226",
       "active": false,
       "species": [
@@ -26936,6 +27176,9 @@
       "volume": "7",
       "publisher_information": "Royal Society of Chemistry (RSC)",
       "country_publication_code": "GB",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Matthew R. [Thayer School of Engineering,Dartmouth College,14 Engineering Drive,Hanover,NH 03755,USA,The Center for Bioenergy Innovation,Oak Ridge National Laboratory,Oak Ridge,TN 37831,USA] (ORCID:0000000265070291) Kubis",
@@ -26959,6 +27202,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1984722",
       "active": false
     },
@@ -28763,6 +29007,9 @@
       "volume": "5",
       "publisher_information": "Elsevier",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Jiangzhe Zhao",
@@ -28841,6 +29088,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/2345102",
       "active": false,
       "has_related_ids": [
@@ -30113,6 +30361,9 @@
       "volume": "10",
       "publisher_information": "Elsevier - Institute of Process Engineering, Chinese Academy of Sciences",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Junyan [Oak Ridge National Laboratory (ORNL),Oak Ridge,TN (United States)] Zhang",
@@ -30312,6 +30563,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/2447539",
       "active": false,
       "has_related_ids": [
@@ -30413,6 +30665,9 @@
       "volume": "10",
       "publisher_information": "Frontiers Research Foundation",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Daniel [Universidad Polit\u00e9cnica de Madrid (Spain); University of Florida,Gainesville,FL (United States)] Conde",
@@ -30485,6 +30740,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/2448205",
       "active": false,
       "species": [
@@ -31350,6 +31606,9 @@
       "volume": "Early View",
       "publisher_information": "Wiley",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Chunliu [Univ. of North Texas,Denton,TX (United States). BioDiscovery Institute; Oak Ridge National Laboratory (ORNL),Oak Ridge,TN (United States). Center for Bioenergy Innovation (CBI)] (ORCID:0000000323076270) Zhuo",
@@ -31420,6 +31679,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/2502147",
       "active": false
     },
@@ -31988,6 +32248,9 @@
       "volume": "8",
       "publisher_information": "Springer Nature",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Chad T. [National Renewable Energy Laboratory,Golden,CO (United States)] (ORCID:0000000164364602) Palumbo",
@@ -32059,6 +32322,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/2540082",
       "active": false,
       "has_related_ids": [
@@ -33858,6 +34122,9 @@
       "volume": "31",
       "publisher_information": "Wiley",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "John L. [Oak Ridge National Laboratory (ORNL),Oak Ridge,TN (United States)] (ORCID:0000000344518947) Field",
@@ -33970,6 +34237,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/3002702",
       "active": false
     },
@@ -34076,6 +34344,9 @@
       "volume": "6",
       "publisher_information": "Elsevier",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Debkumar [Michigan State Univ.,East Lansing,MI (United States)] (ORCID:0009000687930770) Debnath",
@@ -34161,6 +34432,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/3003738",
       "active": false
     },
@@ -34187,6 +34459,9 @@
       "volume": "441",
       "publisher_information": "Elsevier",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Christian O. [Univ. of Tennessee,Knoxville,TN (United States)] Kemefa",
@@ -34255,6 +34530,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/3005416",
       "active": false
     },
@@ -34585,6 +34861,9 @@
       "volume": "339",
       "publisher_information": "Elsevier",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Yue [Oak Ridge National Laboratory (ORNL),Oak Ridge,TN (United States). Center for Nanophase Materials Sciences (CNMS)] (ORCID:0000000327297580) Yuan",
@@ -34660,6 +34939,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/3012502",
       "active": false
     },
@@ -35414,6 +35694,9 @@
       "volume": "209",
       "publisher_information": "Elsevier BV",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Jazib Ali (ORCID:0000000229121979) Irfan",
@@ -35478,6 +35761,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/3025251",
       "active": false
     },
@@ -36142,6 +36426,9 @@
       "volume": "14",
       "publisher_information": "MDPI",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Bal Krishna [Oak Ridge National Laboratory (ORNL),Oak Ridge,TN (United States)] (ORCID:000000027166837X) Maharjan",
@@ -36200,6 +36487,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/3030399",
       "active": false,
       "species": [
@@ -36380,6 +36668,9 @@
       "volume": "126",
       "publisher_information": "American Chemical Society",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Sin\u00e9ad M. [Carbon Containment Lab (CC Lab),New Haven,CT (United States)] (ORCID:0000000326899395) Crotty",
@@ -36460,6 +36751,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/3363067",
       "active": false,
       "has_related_ids": [
@@ -36831,6 +37123,9 @@
       "volume": "29",
       "publisher_information": "Elsevier",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Matthew [Oak Ridge National Laboratory (ORNL),Oak Ridge,TN (United States)] (ORCID:0000000281537154) Langholtz",
@@ -36931,6 +37226,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/3367069",
       "active": false
     },
@@ -36959,6 +37255,9 @@
       "volume": "6",
       "publisher_information": "Maximum Academic Press",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "David [Univ. of Queensland,Brisbane,QLD (Australia); Oak Ridge National Laboratory (ORNL),Oak Ridge,TN (United States)] Kainer",
@@ -37132,6 +37431,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/3367327",
       "active": false,
       "species": [
@@ -37162,6 +37462,9 @@
       "volume": "99",
       "publisher_information": "Elsevier",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Adam M. [Univ. of California,San Diego,CA (United States); Joint BioEnergy Institute (JBEI),Emeryville,CA (United States); Technical Univ. of Denmark,Lyngby (Denmark)] (ORCID:0000000286304800) Feist",
@@ -37185,6 +37488,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/3367793",
       "active": false
     },
@@ -37204,6 +37508,9 @@
       "volume": "54",
       "publisher_information": "Oxford University Press",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Elise K. [Oak Ridge National Laboratory (ORNL),Oak Ridge,TN (United States). Center for Bioenergy Innovation (CBI)] (ORCID:0000000233617475) Kammerdiener",
@@ -37279,6 +37586,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/3374772",
       "active": false
     },
@@ -37438,6 +37746,9 @@
       "volume": "14",
       "publisher_information": "MDPI",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Madhavi [Oak Ridge National Laboratory (ORNL),Oak Ridge,TN (United States)] (ORCID:0000000266772180) Martin",
@@ -37459,6 +37770,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/3377187",
       "active": false
     },
@@ -37565,6 +37877,9 @@
       "volume": "28",
       "publisher_information": "Royal Society of Chemistry",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Liangyu [Oak Ridge National Laboratory (ORNL),Oak Ridge,TN (United States)] (ORCID:0009000212029938) Qian",
@@ -37661,6 +37976,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/3385030",
       "active": false
     },
@@ -37735,6 +38051,9 @@
       "volume": "23",
       "publisher_information": "Royal Society of Chemistry (RSC)",
       "country_publication_code": "GB",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "David G. [Renewable Resources and Enabling Sciences Center,National Renewable Energy Laboratory,Golden,USA] (ORCID:0000000342964855) Brandner",
@@ -37849,6 +38168,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1807634",
       "active": false
     },
@@ -37874,6 +38194,9 @@
       "volume": "23",
       "publisher_information": "Royal Society of Chemistry",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Junyan [Oak Ridge National Lab. (ORNL),Oak Ridge,TN (United States); Univ. of Maryland,College Park,MD (United States)] Zhang",
@@ -37942,6 +38265,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1862140",
       "active": false
     },
@@ -37978,6 +38302,9 @@
       "volume": "2",
       "publisher_information": "Cell Press",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Alissa [National Renewable Energy Lab. (NREL),Golden,CO (United States). Renewable Resources and Enabling Science Center; Oak Ridge National Lab. (ORNL),Oak Ridge,TN (United States). Center for Bioenergy Innovation (CBI)] Bleem",
@@ -38095,6 +38422,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1873828",
       "active": false,
       "species": [
@@ -38130,6 +38458,9 @@
         "Unknown"
       ],
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Xu Yaping",
@@ -38244,6 +38575,7 @@
           ]
         }
       ],
+      "product_type": "DA",
       "dataset_url": "https://fair.ornl.gov/switchgrass/Sustainability_Trait_Modeling_Field_Grown_Switchgrass_UAv.htm",
       "active": true,
       "has_related_ids": [
@@ -38268,6 +38600,9 @@
         "Unknown"
       ],
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Samantha M Surber",
@@ -38365,6 +38700,7 @@
           ]
         }
       ],
+      "product_type": "DA",
       "dataset_url": "https://labkey.ornl.gov/labkey/CBI/Tsai/public_data/Plant_sulfate_transporter_protein_sequences_for_phylogenetic_analysis/project-begin.view?",
       "active": true
     },
@@ -42500,6 +42836,9 @@
         "Unknown"
       ],
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Doug Hyatt",
@@ -42577,6 +42916,7 @@
           ]
         }
       ],
+      "product_type": "DA",
       "dataset_url": "https://labkey.ornl.gov/labkey/CBI/Jacobson/PUBLIC_DATA/poplar_pangenome/pan_genome_graph/project-begin.view?",
       "active": true,
       "species": [
@@ -49151,6 +49491,9 @@
       "volume": "19",
       "publisher_information": "BioMed Central",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Melque Nat\u00e3 [Univ. of Campinas (UNICAMP),Sao Paulo (Brazil)] Silva",
@@ -49206,6 +49549,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/3818195",
       "active": false
     },
@@ -49326,6 +49670,9 @@
         "Biomass & Feedstock"
       ],
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Doug Hyatt",
@@ -49377,6 +49724,7 @@
           ]
         }
       ],
+      "product_type": "DA",
       "dataset_url": "https://labkey.ornl.gov/labkey/CBI/Jacobson/PUBLIC_DATA/poplar_pangenome/graph_variants/project-begin.view?",
       "active": true,
       "species": [
@@ -49415,6 +49763,9 @@
         "Biomass & Feedstock"
       ],
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Doug Hyatt",
@@ -49650,6 +50001,7 @@
           ]
         }
       ],
+      "product_type": "DA",
       "dataset_url": "https://labkey.ornl.gov/labkey/CBI/Jacobson/PUBLIC_DATA/poplar_pangenome/assemblies/project-begin.view",
       "active": true,
       "species": [
@@ -49687,6 +50039,9 @@
         "Biomass & Feedstock"
       ],
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Doug Hyatt",
@@ -49922,6 +50277,7 @@
           ]
         }
       ],
+      "product_type": "DA",
       "dataset_url": "https://labkey.ornl.gov/labkey/CBI/Jacobson/PUBLIC_DATA/poplar_pangenome/Long_Reads/project-begin.view",
       "active": true,
       "species": [
@@ -50079,6 +50435,9 @@
       "volume": "189",
       "publisher_information": "Wiley",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Gerald A. [Oak Ridge National Laboratory (ORNL),Oak Ridge,TN (United States). Center for Bioenergy Innovation (CBI)] (ORCID:0000000301061289) Tuskan",
@@ -50158,6 +50517,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/3520183",
       "active": false
     },
@@ -50376,6 +50736,9 @@
       "volume": "93",
       "publisher_information": "Elsevier BV",
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Thomas C. Willis",
@@ -50454,6 +50817,7 @@
           }
         }
       ],
+      "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/17426534",
       "active": false,
       "species": [
@@ -50484,6 +50848,9 @@
         "Unknown"
       ],
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Doug Hyatt",
@@ -50538,6 +50905,7 @@
           ]
         }
       ],
+      "product_type": "DA",
       "dataset_url": "https://labkey.ornl.gov/labkey/CBI/Jacobson/PUBLIC_DATA/poplar_pangenome/illumina_bams/project-begin.view?wizard=true",
       "active": true,
       "species": [
@@ -50575,12 +50943,22 @@
         "Biomass & Feedstock"
       ],
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
-          "name": "Doug Hyatt and Daniel Jacobson",
+          "name": "Doug Hyatt",
           "primaryContact": true,
           "individual_roles": [
             "FirstAuthor"
+          ]
+        },
+        {
+          "name": "Daniel Jacobson",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
           ]
         }
       ],
@@ -50615,6 +50993,7 @@
           ]
         }
       ],
+      "product_type": "DA",
       "dataset_url": "https://labkey.ornl.gov/labkey/CBI/Jacobson/PUBLIC_DATA/poplar_pangenome/genes/project-begin.view?",
       "active": true,
       "species": [
@@ -50651,6 +51030,9 @@
         "Biomass & Feedstock"
       ],
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Doug Hyatt",
@@ -50887,6 +51269,7 @@
           ]
         }
       ],
+      "product_type": "DA",
       "dataset_url": "https://labkey.ornl.gov/labkey/CBI/Jacobson/PUBLIC_DATA/poplar_pangenome/PacBio_Iso-Seq/project-begin.view",
       "active": true,
       "species": [
@@ -50921,6 +51304,9 @@
         "Biomass & Feedstock"
       ],
       "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Doug Hyatt",
@@ -51157,7 +51543,309 @@
           ]
         }
       ],
+      "product_type": "DA",
       "dataset_url": "https://labkey.ornl.gov/labkey/CBI/Jacobson/PUBLIC_DATA/poplar_pangenome/Short_reads/project-begin.view?",
+      "active": true,
+      "species": [
+        {
+          "scientificName": "Populus",
+          "NCBITaxID": 3689
+        },
+        {
+          "scientificName": "Populus trichocarpa",
+          "NCBITaxID": 3694
+        }
+      ]
+    },
+    {
+      "brc": "CBI",
+      "title": "A species-specific repeat library for Populus trichocarpa , with repeat annotations of 88 haplotype-resolved assemblies and the Nisqually-1 v4.1 reference genome",
+      "description": "A newPopulus trichocarpa-specific repeat library, built de novo from the Nisqually-1 v4 reference assembly following the MAKER-P advanced repeat library protocol: MITE-Hunter for miniature inverted-repeat transposable elements, LTRharvest and LTRdigest for LTR retrotransposons, RepeatModeler2 for additional de novo families, and ProtExcluder screening to remove gene-derived sequences. The library masks 41% of the v4.1 reference genome, compared with 26.5% masked in the Phytozome v4.1 release, consistent with prior estimates of repeat content in the species. Also included are RepeatMasker annotations and soft-masked sequences for the 88 haplotype-resolved assemblies of 44 genotypes (39.9\u201342.0% masked) and for the v4.1 reference.Original assemblies can be found here:",
+      "abstract": "A newPopulus trichocarpa-specific repeat library, built de novo from the Nisqually-1 v4 reference assembly following the MAKER-P advanced repeat library protocol: MITE-Hunter for miniature inverted-repeat transposable elements, LTRharvest and LTRdigest for LTR retrotransposons, RepeatModeler2 for additional de novo families, and ProtExcluder screening to remove gene-derived sequences. The library masks 41% of the v4.1 reference genome, compared with 26.5% masked in the Phytozome v4.1 release, consistent with prior estimates of repeat content in the species. Also included are RepeatMasker annotations and soft-masked sequences for the 88 haplotype-resolved assemblies of 44 genotypes (39.9\u201342.0% masked) and for the v4.1 reference.Original assemblies can be found here:",
+      "date": "2026-12-03",
+      "identifier": "https://www.osti.gov/biblio/17431142",
+      "bibliographicCitation": "https://doi.org/10.25983/CBI/17431142",
+      "keywords": [
+        "poplar",
+        "populus",
+        "populus trichocarpa",
+        "repeats",
+        "repetitive",
+        "repeat library",
+        "repeat masking",
+        "CBI"
+      ],
+      "topic": [
+        "Biomass & Feedstock"
+      ],
+      "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
+      "creator": [
+        {
+          "name": "Doug Hyatt",
+          "primaryContact": true,
+          "individual_roles": [
+            "FirstAuthor"
+          ]
+        },
+        {
+          "name": "Daniel Jacobson",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        }
+      ],
+      "funding": [
+        {
+          "fundingOrganization": {
+            "organizationName": "USDOE Office of Science (SC), Biological and Environmental Research (BER)"
+          },
+          "awardNumber": "AC05-00OR22725"
+        }
+      ],
+      "relatedItem": [],
+      "media": [
+        {
+          "media_id": 3722262,
+          "revision": 1,
+          "osti_id": 17431142,
+          "media_title": "",
+          "media_source": "ELINK_2_API",
+          "date_added": "2026-12-03T20:28:17.478+00:00",
+          "date_updated": "2026-12-03T20:28:17.992+00:00",
+          "files": [
+            {
+              "media_file_id": 14519815,
+              "media_id": 3722262,
+              "revision": 1,
+              "media_type": "O",
+              "url": "https://labkey.ornl.gov/labkey/CBI/Jacobson/PUBLIC_DATA/poplar_pangenome/repeats/project-begin.view?",
+              "date_file_added": "2026-12-03T20:28:17.506+00:00",
+              "date_file_updated": "2026-12-03T20:28:17.986+00:00"
+            }
+          ]
+        }
+      ],
+      "product_type": "DA",
+      "dataset_url": "https://labkey.ornl.gov/labkey/CBI/Jacobson/PUBLIC_DATA/poplar_pangenome/repeats/project-begin.view?",
+      "active": true,
+      "species": [
+        {
+          "scientificName": "Populus",
+          "NCBITaxID": 3689
+        },
+        {
+          "scientificName": "Populus trichocarpa",
+          "NCBITaxID": 3694
+        }
+      ]
+    },
+    {
+      "brc": "CBI",
+      "title": "Short-read variant calls (GATK4) for 1,492 Populus trichocarpa genotypes against the Nisqually-1 v4.1 reference genome.",
+      "description": "Small-variant calls for 1,492Populus trichocarpa(black cottonwood) genotypes from natural populations from British Columbia to northern California, made from Illumina whole-genome resequencing reads aligned to the Nisqually-1 v4.1 reference genome. Variants were called for each sample with GATK4 HaplotypeCaller, combined with CombineGVCFs and jointly genotyped with GenotypeGVCFs. SNP sites, biallelic and multiallelic, were recalibrated with Variant Quality Score Recalibration (VQSR) against a curated SNP truth set from a 7\u00d77 mapping population, and their FILTER field gives PASS or a VQSR tranche. Indels and sites mixing SNP and indel alleles were not recalibrated. The full call set contains 62,726,355 variant records, and a separate file holds the 38,296,959 biallelic SNPs. The VQSR tranche table and diagnostic plots are also included.",
+      "abstract": "Small-variant calls for 1,492Populus trichocarpa(black cottonwood) genotypes from natural populations from British Columbia to northern California, made from Illumina whole-genome resequencing reads aligned to the Nisqually-1 v4.1 reference genome. Variants were called for each sample with GATK4 HaplotypeCaller, combined with CombineGVCFs and jointly genotyped with GenotypeGVCFs. SNP sites, biallelic and multiallelic, were recalibrated with Variant Quality Score Recalibration (VQSR) against a curated SNP truth set from a 7\u00d77 mapping population, and their FILTER field gives PASS or a VQSR tranche. Indels and sites mixing SNP and indel alleles were not recalibrated. The full call set contains 62,726,355 variant records, and a separate file holds the 38,296,959 biallelic SNPs. The VQSR tranche table and diagnostic plots are also included.",
+      "date": "2026-12-03",
+      "identifier": "https://www.osti.gov/biblio/17431149",
+      "bibliographicCitation": "https://doi.org/10.25983/CBI/17431149",
+      "keywords": [
+        "poplar",
+        "populus",
+        "populus trichocarpa",
+        "SNPs",
+        "polymorphisms",
+        "variants",
+        "gatk",
+        "CBI"
+      ],
+      "topic": [
+        "Biomass & Feedstock"
+      ],
+      "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
+      "creator": [
+        {
+          "name": "Doug Hyatt",
+          "primaryContact": true,
+          "individual_roles": [
+            "FirstAuthor"
+          ]
+        },
+        {
+          "name": "David Kainer",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Chanaka R. Abeyratne",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Hari Chhetri",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Daniel Jacobson",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        }
+      ],
+      "funding": [
+        {
+          "fundingOrganization": {
+            "organizationName": "USDOE Office of Science (SC), Biological and Environmental Research (BER)"
+          },
+          "awardNumber": "AC05-00OR22725"
+        }
+      ],
+      "relatedItem": [],
+      "media": [
+        {
+          "media_id": 3722268,
+          "revision": 1,
+          "osti_id": 17431149,
+          "media_title": "",
+          "media_source": "ELINK_2_API",
+          "date_added": "2026-12-03T21:09:47.378+00:00",
+          "date_updated": "2026-12-03T21:09:47.760+00:00",
+          "files": [
+            {
+              "media_file_id": 14519836,
+              "media_id": 3722268,
+              "revision": 1,
+              "media_type": "O",
+              "url": "https://labkey.ornl.gov/labkey/CBI/Jacobson/PUBLIC_DATA/poplar_pangenome/populus_trichocarpa_snps/project-begin.view?",
+              "date_file_added": "2026-12-03T21:09:47.406+00:00",
+              "date_file_updated": "2026-12-03T21:09:47.750+00:00"
+            }
+          ]
+        }
+      ],
+      "product_type": "DA",
+      "dataset_url": "https://labkey.ornl.gov/labkey/CBI/Jacobson/PUBLIC_DATA/poplar_pangenome/populus_trichocarpa_snps/project-begin.view?",
+      "active": true,
+      "species": [
+        {
+          "scientificName": "Populus",
+          "NCBITaxID": 3689
+        },
+        {
+          "scientificName": "Populus trichocarpa",
+          "NCBITaxID": 3694
+        }
+      ]
+    },
+    {
+      "brc": "CBI",
+      "title": "Combined GATK4 and PanGenie SNP set and population structure of 1,492 Populus trichocarpa genotypes.",
+      "description": "The SNP set used for population-structure analyses of 1,492Populus trichocarpagenotypes: 15.5 million biallelic SNPs combining GATK4 short-read calls with PanGenie graph genotypes, with a per-SNP label giving its source. Also included are the SNP lists that define each analysis (MAF and Hardy\u2013Weinberg filtered, LD-pruned, and two 500,000-SNP subsets), the 1,453 non-clonal genotypes, and the results. These are ADMIXTURE ancestry proportions, allele frequencies, Fst matrices and cross-validation errors for K = 2\u201315 in both subsets; principal components; and the UMAP embedding and HDBSCAN clusters behind Fig. 2 of Hyatt et al. (in revision).",
+      "abstract": "The SNP set used for population-structure analyses of 1,492Populus trichocarpagenotypes: 15.5 million biallelic SNPs combining GATK4 short-read calls with PanGenie graph genotypes, with a per-SNP label giving its source. Also included are the SNP lists that define each analysis (MAF and Hardy\u2013Weinberg filtered, LD-pruned, and two 500,000-SNP subsets), the 1,453 non-clonal genotypes, and the results. These are ADMIXTURE ancestry proportions, allele frequencies, Fst matrices and cross-validation errors for K = 2\u201315 in both subsets; principal components; and the UMAP embedding and HDBSCAN clusters behind Fig. 2 of Hyatt et al. (in revision).",
+      "date": "2026-12-03",
+      "identifier": "https://www.osti.gov/biblio/17431150",
+      "bibliographicCitation": "https://doi.org/10.25983/CBI/17431150",
+      "keywords": [
+        "poplar",
+        "populus",
+        "populus trichocarpa",
+        "pangenome",
+        "poplar pangenome",
+        "population structure",
+        "snps",
+        "variants",
+        "CBI"
+      ],
+      "topic": [
+        "Biomass & Feedstock"
+      ],
+      "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
+      "creator": [
+        {
+          "name": "Doug Hyatt",
+          "primaryContact": true,
+          "individual_roles": [
+            "FirstAuthor"
+          ]
+        },
+        {
+          "name": "Mallory Morgan",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Chanaka R. Abeyratne",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Hari Chhetri",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Daniel Jacobson.",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        }
+      ],
+      "funding": [
+        {
+          "fundingOrganization": {
+            "organizationName": "USDOE Office of Science (SC), Biological and Environmental Research (BER)"
+          },
+          "awardNumber": "AC05-00OR22725"
+        }
+      ],
+      "relatedItem": [],
+      "media": [
+        {
+          "media_id": 3722269,
+          "revision": 1,
+          "osti_id": 17431150,
+          "media_title": "",
+          "media_source": "ELINK_2_API",
+          "date_added": "2026-12-03T21:14:12.944+00:00",
+          "date_updated": "2026-12-03T21:14:13.970+00:00",
+          "files": [
+            {
+              "media_file_id": 14519837,
+              "media_id": 3722269,
+              "revision": 1,
+              "media_type": "O",
+              "url": "https://labkey.ornl.gov/labkey/CBI/Jacobson/PUBLIC_DATA/poplar_pangenome/graph_variants_population_structure/project-begin.view?",
+              "date_file_added": "2026-12-03T21:14:12.958+00:00",
+              "date_file_updated": "2026-12-03T21:14:13.964+00:00"
+            }
+          ]
+        }
+      ],
+      "product_type": "DA",
+      "dataset_url": "https://labkey.ornl.gov/labkey/CBI/Jacobson/PUBLIC_DATA/poplar_pangenome/graph_variants_population_structure/project-begin.view?",
       "active": true,
       "species": [
         {
