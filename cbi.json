@@ -49304,9 +49304,9 @@
     },
     {
       "brc": "CBI",
-      "title": "graph_variants",
-      "description": "Populus trichocarpavariants from the pangenome graph VCF were genotyped across a broader population of 1492 samples using the k-mer genotyping tool Pangenie (https://github.com/eblerjana/pangenie).",
-      "abstract": "Populus trichocarpavariants from the pangenome graph VCF were genotyped across a broader population of 1492 samples using the k-mer genotyping tool Pangenie (https://github.com/eblerjana/pangenie).",
+      "title": "Graph-based genotypes (PanGenie) of 1,492 Populus trichocarpa trees for variants in an 88-haplotype pangenome",
+      "description": "Genotypes of 1,492 Populus trichocarpa trees for variants in a Minigraph-Cactus pangenome graph of 88 haplotype-resolved assemblies, obtained with PanGenie from Illumina short reads. Version 2 provides the per-tree PanGenie VCFs with genotype qualities, the merged bubble-level VCF, and the merged VCF decomposed into individual variants with vcfwave: 16.9 million SNPs (15.0 million biallelic, also provided separately), 6.3 million indels and structural variants. A separate file holds the 342,115 structural variants (\u226550 bp) after Truvari collapse. Coordinates follow the PanGenie reference, also provided, in which v4.1 scaffolds 25 and 45 precede chromosome 19; the README gives the conversion to v4.1. Version 1, a single file released before publication that also includes tree BESC-166, is kept unchanged in a subdirectory. Version 2 underlies the variant analyses in the pangenome publication. Graph can be found here: https://doi.org/10.25983/CBI/3014179 Reads can be found here: https://doi.org/10.25983/CBI/17430963",
+      "abstract": "Genotypes of 1,492 Populus trichocarpa trees for variants in a Minigraph-Cactus pangenome graph of 88 haplotype-resolved assemblies, obtained with PanGenie from Illumina short reads. Version 2 provides the per-tree PanGenie VCFs with genotype qualities, the merged bubble-level VCF, and the merged VCF decomposed into individual variants with vcfwave: 16.9 million SNPs (15.0 million biallelic, also provided separately), 6.3 million indels and structural variants. A separate file holds the 342,115 structural variants (\u226550 bp) after Truvari collapse. Coordinates follow the PanGenie reference, also provided, in which v4.1 scaffolds 25 and 45 precede chromosome 19; the README gives the conversion to v4.1. Version 1, a single file released before publication that also includes tree BESC-166, is kept unchanged in a subdirectory. Version 2 underlies the variant analyses in the pangenome publication. Graph can be found here: https://doi.org/10.25983/CBI/3014179 Reads can be found here: https://doi.org/10.25983/CBI/17430963",
       "date": "2026-09-30",
       "identifier": "https://www.osti.gov/biblio/17031160",
       "bibliographicCitation": "https://doi.org/10.25983/CBI/17031160",
@@ -49329,11 +49329,17 @@
       "creator": [
         {
           "name": "Doug Hyatt",
-          "primaryContact": true
+          "primaryContact": true,
+          "individual_roles": [
+            "FirstAuthor"
+          ]
         },
         {
           "name": "Daniel Jacobson",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         }
       ],
       "funding": [
@@ -49344,7 +49350,12 @@
           "awardNumber": "AC05-00OR22725"
         }
       ],
-      "relatedItem": [],
+      "relatedItem": [
+        {
+          "relatedItemIdentifier": "10.25983/CBI/17430963",
+          "relatedItemType": "JournalArticle"
+        }
+      ],
       "media": [
         {
           "media_id": 3320253,
@@ -49377,6 +49388,9 @@
           "scientificName": "Populus trichocarpa",
           "NCBITaxID": 3694
         }
+      ],
+      "has_related_ids": [
+        "doi:10.25983/CBI/17430963"
       ]
     },
     {
@@ -50525,6 +50539,625 @@
         }
       ],
       "dataset_url": "https://labkey.ornl.gov/labkey/CBI/Jacobson/PUBLIC_DATA/poplar_pangenome/illumina_bams/project-begin.view?wizard=true",
+      "active": true,
+      "species": [
+        {
+          "scientificName": "Populus",
+          "NCBITaxID": 3689
+        },
+        {
+          "scientificName": "Populus trichocarpa",
+          "NCBITaxID": 3694
+        }
+      ]
+    },
+    {
+      "brc": "CBI",
+      "title": "A pan-gene set and per-assembly gene annotations for 88 haplotype-resolved Populus trichocarpa genomes and the Nisqually-1 v4 reference.",
+      "description": "A pan-gene set and the gene annotations it was built from, for 88 haplotype-resolved assemblies of 44Populus trichocarpagenotypes and the Nisqually-1 v4 reference assembly. Each assembly was annotated with a single pipeline: GeneMark-ETP with Iso-Seq transcript and protein evidence, refined with full-length reference protein alignments and filtered for internal stop codons, lack of support and transposon-derived models. Each assembly has GTF, protein, coding-sequence and InterProScan files, averaging 36,712 genes per haplotype. Clustering one protein per gene with MMseqs2 and removing transposon- and rDNA-derived clusters gave 49,914 pan-genes, provided with full membership, a genotype presence/absence matrix, per-haplotype copy counts, representative proteins, occupancy classes (core, soft-core, shell, cloud) and cross-references to the JGI v4.1 annotation. Results of a test of whether gene absences reflect missing annotation rather than missing sequence are also included.Original assemblies found here:",
+      "abstract": "A pan-gene set and the gene annotations it was built from, for 88 haplotype-resolved assemblies of 44Populus trichocarpagenotypes and the Nisqually-1 v4 reference assembly. Each assembly was annotated with a single pipeline: GeneMark-ETP with Iso-Seq transcript and protein evidence, refined with full-length reference protein alignments and filtered for internal stop codons, lack of support and transposon-derived models. Each assembly has GTF, protein, coding-sequence and InterProScan files, averaging 36,712 genes per haplotype. Clustering one protein per gene with MMseqs2 and removing transposon- and rDNA-derived clusters gave 49,914 pan-genes, provided with full membership, a genotype presence/absence matrix, per-haplotype copy counts, representative proteins, occupancy classes (core, soft-core, shell, cloud) and cross-references to the JGI v4.1 annotation. Results of a test of whether gene absences reflect missing annotation rather than missing sequence are also included.Original assemblies found here:",
+      "date": "2026-12-02",
+      "identifier": "https://www.osti.gov/biblio/17430961",
+      "bibliographicCitation": "https://doi.org/10.25983/CBI/17430961",
+      "keywords": [
+        "poplar",
+        "populus",
+        "populus trichocarpa",
+        "genes",
+        "gene models",
+        "interpro",
+        "pangenes",
+        "pangenome",
+        "presence-absence",
+        "CBI"
+      ],
+      "topic": [
+        "Biomass & Feedstock"
+      ],
+      "country_publication_code": "US",
+      "creator": [
+        {
+          "name": "Doug Hyatt and Daniel Jacobson",
+          "primaryContact": true,
+          "individual_roles": [
+            "FirstAuthor"
+          ]
+        }
+      ],
+      "funding": [
+        {
+          "fundingOrganization": {
+            "organizationName": "USDOE Office of Science (SC), Biological and Environmental Research (BER)"
+          },
+          "awardNumber": "AC05-00OR22725"
+        }
+      ],
+      "relatedItem": [],
+      "media": [
+        {
+          "media_id": 3722003,
+          "revision": 1,
+          "osti_id": 17430961,
+          "media_title": "",
+          "media_source": "ELINK_2_API",
+          "date_added": "2026-12-02T17:41:13.549+00:00",
+          "date_updated": "2026-12-02T17:41:14.138+00:00",
+          "files": [
+            {
+              "media_file_id": 14519195,
+              "media_id": 3722003,
+              "revision": 1,
+              "media_type": "O",
+              "url": "https://labkey.ornl.gov/labkey/CBI/Jacobson/PUBLIC_DATA/poplar_pangenome/genes/project-begin.view?",
+              "date_file_added": "2026-12-02T17:41:13.601+00:00",
+              "date_file_updated": "2026-12-02T17:41:14.107+00:00"
+            }
+          ]
+        }
+      ],
+      "dataset_url": "https://labkey.ornl.gov/labkey/CBI/Jacobson/PUBLIC_DATA/poplar_pangenome/genes/project-begin.view?",
+      "active": true,
+      "species": [
+        {
+          "scientificName": "Populus",
+          "NCBITaxID": 3689
+        },
+        {
+          "scientificName": "Populus trichocarpa",
+          "NCBITaxID": 3694
+        }
+      ]
+    },
+    {
+      "brc": "CBI",
+      "title": "PacBio Iso-Seq reads, full-length isoforms and a non-redundant transcript set from 28 Populus trichocarpa genotypes",
+      "description": "PacBio Iso-Seq data from 30 libraries of 28Populus trichocarpagenotypes, sequenced on the PacBio Sequel IIe at the DOE Joint Genome Institute (proposal 506486) and processed with JGI's Iso-Seq pipeline. For each library the dataset provides the circular consensus (CCS) reads, the full-length non-chimeric (FLNC) reads and the polished high-quality isoforms. Also included is a non-redundant transcript set, made by pooling the polished isoforms of all 30 libraries and clustering them with MMseqs2 (95% identity, 90% coverage). A per-library table gives each library's genotype, JGI identifiers and summary statistics.",
+      "abstract": "PacBio Iso-Seq data from 30 libraries of 28Populus trichocarpagenotypes, sequenced on the PacBio Sequel IIe at the DOE Joint Genome Institute (proposal 506486) and processed with JGI's Iso-Seq pipeline. For each library the dataset provides the circular consensus (CCS) reads, the full-length non-chimeric (FLNC) reads and the polished high-quality isoforms. Also included is a non-redundant transcript set, made by pooling the polished isoforms of all 30 libraries and clustering them with MMseqs2 (95% identity, 90% coverage). A per-library table gives each library's genotype, JGI identifiers and summary statistics.",
+      "date": "2026-12-02",
+      "identifier": "https://www.osti.gov/biblio/17430962",
+      "bibliographicCitation": "https://doi.org/10.25983/CBI/17430962",
+      "keywords": [
+        "poplar",
+        "populus",
+        "populus trichocarpa",
+        "transcriptome",
+        "transcript",
+        "RNA-seq",
+        "isoseq",
+        "reads",
+        "CBI"
+      ],
+      "topic": [
+        "Biomass & Feedstock"
+      ],
+      "country_publication_code": "US",
+      "creator": [
+        {
+          "name": "Doug Hyatt",
+          "primaryContact": true,
+          "individual_roles": [
+            "FirstAuthor"
+          ]
+        },
+        {
+          "name": "Mallory Morgan",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Hari Chhetri",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Chanaka R. Abeyratne",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Manesh Shah",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Annie Furches",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "David Kainer",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Michael Garvin",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Sara Jawdy",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Tao Yao",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Miaomiao Li",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Jin-Gui Chen",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Posy E. Busby",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Kerrie Barry",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Chris Daum",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Yuko Yoshinaga",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Anna Lipzen",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Jie Guo",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Jeremy Schmutz",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Jerry Jenkins",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "John Lovell",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Chris Plott",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Lori Beth Boston",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Jenell Webber",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Jane Grimwood",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Jayson Talag",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Shanmugam Rajasekar",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Gerald A. Tuskan",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Daniel Jacobson.",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        }
+      ],
+      "funding": [
+        {
+          "fundingOrganization": {
+            "organizationName": "USDOE Office of Science (SC), Biological and Environmental Research (BER)"
+          },
+          "awardNumber": "AC05-00OR22725"
+        }
+      ],
+      "relatedItem": [],
+      "media": [
+        {
+          "media_id": 3722004,
+          "revision": 1,
+          "osti_id": 17430962,
+          "media_title": "",
+          "media_source": "ELINK_2_API",
+          "date_added": "2026-12-02T17:45:55.829+00:00",
+          "date_updated": "2026-12-02T17:45:56.258+00:00",
+          "files": [
+            {
+              "media_file_id": 14519196,
+              "media_id": 3722004,
+              "revision": 1,
+              "media_type": "O",
+              "url": "https://labkey.ornl.gov/labkey/CBI/Jacobson/PUBLIC_DATA/poplar_pangenome/PacBio_Iso-Seq/project-begin.view",
+              "date_file_added": "2026-12-02T17:45:55.862+00:00",
+              "date_file_updated": "2026-12-02T17:45:56.238+00:00"
+            }
+          ]
+        }
+      ],
+      "dataset_url": "https://labkey.ornl.gov/labkey/CBI/Jacobson/PUBLIC_DATA/poplar_pangenome/PacBio_Iso-Seq/project-begin.view",
+      "active": true,
+      "species": [
+        {
+          "scientificName": "Populus",
+          "NCBITaxID": 3689
+        },
+        {
+          "scientificName": "Populus trichocarpa",
+          "NCBITaxID": 3694
+        }
+      ]
+    },
+    {
+      "brc": "CBI",
+      "title": "Trimmed Illumina resequencing reads for 1,492 Populus trichocarpa genotypes",
+      "description": "Illumina whole-genome resequencing reads from 1,492Populus trichocarpa(black cottonwood) genotypes sampled from natural populations from British Columbia to northern California. These are not the raw reads: adapters were trimmed and reads quality-filtered with BBDuk, and each genotype has one gzip-compressed FASTQ file [of interleaved paired-end reads].",
+      "abstract": "Illumina whole-genome resequencing reads from 1,492Populus trichocarpa(black cottonwood) genotypes sampled from natural populations from British Columbia to northern California. These are not the raw reads: adapters were trimmed and reads quality-filtered with BBDuk, and each genotype has one gzip-compressed FASTQ file [of interleaved paired-end reads].",
+      "date": "2026-12-02",
+      "identifier": "https://www.osti.gov/biblio/17430963",
+      "bibliographicCitation": "https://doi.org/10.25983/CBI/17430963",
+      "keywords": [
+        "poplar",
+        "populus",
+        "populus trichocarpa",
+        "illumina",
+        "reads",
+        "short reads",
+        "CBI"
+      ],
+      "topic": [
+        "Biomass & Feedstock"
+      ],
+      "country_publication_code": "US",
+      "creator": [
+        {
+          "name": "Doug Hyatt",
+          "primaryContact": true,
+          "individual_roles": [
+            "FirstAuthor"
+          ]
+        },
+        {
+          "name": "Mallory Morgan",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Hari Chhetri",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Chanaka R. Abeyratne",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Manesh Shah",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Annie Furches",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "David Kainer",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Michael Garvin",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Sara Jawdy",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Tao Yao",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Miaomiao Li",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Jin-Gui Chen",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Posy E. Busby",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Kerrie Barry",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Chris Daum",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Yuko Yoshinaga",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Anna Lipzen",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Jie Guo",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Jeremy Schmutz",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Jerry Jenkins",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "John Lovell",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Chris Plott",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Lori Beth Boston",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Jenell Webber",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Jane Grimwood",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Jayson Talag",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Shanmugam Rajasekar",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Gerald A. Tuskan",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Daniel Jacobson.",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        }
+      ],
+      "funding": [
+        {
+          "fundingOrganization": {
+            "organizationName": "USDOE Office of Science (SC), Biological and Environmental Research (BER)"
+          },
+          "awardNumber": "AC05-00OR22725"
+        }
+      ],
+      "relatedItem": [],
+      "media": [
+        {
+          "media_id": 3722005,
+          "revision": 1,
+          "osti_id": 17430963,
+          "media_title": "",
+          "media_source": "ELINK_2_API",
+          "date_added": "2026-12-02T17:53:46.693+00:00",
+          "date_updated": "2026-12-02T17:53:47.509+00:00",
+          "files": [
+            {
+              "media_file_id": 14519199,
+              "media_id": 3722005,
+              "revision": 1,
+              "media_type": "O",
+              "url": "https://labkey.ornl.gov/labkey/CBI/Jacobson/PUBLIC_DATA/poplar_pangenome/Short_reads/project-begin.view?",
+              "date_file_added": "2026-12-02T17:53:46.735+00:00",
+              "date_file_updated": "2026-12-02T17:53:47.482+00:00"
+            }
+          ]
+        }
+      ],
+      "dataset_url": "https://labkey.ornl.gov/labkey/CBI/Jacobson/PUBLIC_DATA/poplar_pangenome/Short_reads/project-begin.view?",
       "active": true,
       "species": [
         {
