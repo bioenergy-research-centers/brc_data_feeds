@@ -7461,6 +7461,12 @@
       "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1542755",
       "active": false,
+      "species": [
+        {
+          "scientificName": "Salix viminalis",
+          "NCBITaxID": 40686
+        }
+      ],
       "has_related_ids": [
         "NREL/JA-2700-73918"
       ]
@@ -13601,7 +13607,13 @@
       ],
       "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1626951",
-      "active": false
+      "active": false,
+      "species": [
+        {
+          "scientificName": "Salix",
+          "NCBITaxID": 40685
+        }
+      ]
     },
     {
       "brc": "CBI",
@@ -21283,7 +21295,13 @@
       ],
       "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1834653",
-      "active": false
+      "active": false,
+      "species": [
+        {
+          "scientificName": "Viridiplantae",
+          "NCBITaxID": 33090
+        }
+      ]
     },
     {
       "brc": "CBI",
@@ -21805,7 +21823,8 @@
       "active": false,
       "species": [
         {
-          "scientificName": "Rhodococcus opacus PD630"
+          "scientificName": "Rhodococcus opacus PD630",
+          "NCBITaxID": 543736
         }
       ]
     },
@@ -27131,6 +27150,12 @@
       "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1984226",
       "active": false,
+      "species": [
+        {
+          "scientificName": "Sphingobium",
+          "NCBITaxID": 165695
+        }
+      ],
       "has_related_ids": [
         "NREL/JA-2A00-86481"
       ]
@@ -51825,6 +51850,337 @@
         {
           "scientificName": "Populus trichocarpa",
           "NCBITaxID": 3694
+        }
+      ]
+    },
+    {
+      "brc": "CBI",
+      "title": "Study 2 - PtLecRLK1-Mediated Poplar-Ectomycorrhizal Interactions",
+      "description": "This study investigated the influence of PtLecRLK1 overexpression on ectomycorrhizal fungal interactions inPopulus tremula \u00d7 alba. Wild-type plants and two transgenic overexpression lines (pp7 and pp19) were inoculated with five ectomycorrhizal fungal species and phenotyped during a 51-day establishment phase and a 36-day regrowth phase following coppicing.",
+      "abstract": "This study investigated the influence of PtLecRLK1 overexpression on ectomycorrhizal fungal interactions inPopulus tremula \u00d7 alba. Wild-type plants and two transgenic overexpression lines (pp7 and pp19) were inoculated with five ectomycorrhizal fungal species and phenotyped during a 51-day establishment phase and a 36-day regrowth phase following coppicing.",
+      "date": "2026-12-07",
+      "identifier": "https://www.osti.gov/biblio/17431421",
+      "bibliographicCitation": "https://doi.org/10.25983/CBI/17431421",
+      "keywords": [
+        "Populus tremula",
+        "Populus alba",
+        "PtLecRLK1",
+        "gene overexpression",
+        "ectomycorrhizal fungi",
+        "coppicing",
+        "regrowth",
+        "CBI"
+      ],
+      "topic": [
+        "Biomass & Feedstock"
+      ],
+      "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
+      "creator": [
+        {
+          "name": "Tomas Allen Rush",
+          "primaryContact": true,
+          "individual_roles": [
+            "FirstAuthor"
+          ]
+        },
+        {
+          "name": "Jin-Gui Chen",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "John Lagergren",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        }
+      ],
+      "funding": [
+        {
+          "fundingOrganization": {
+            "organizationName": "USDOE Office of Science (SC), Biological and Environmental Research (BER)"
+          },
+          "awardNumber": "AC05-00OR22725"
+        }
+      ],
+      "relatedItem": [],
+      "media": [
+        {
+          "media_id": 3722689,
+          "revision": 1,
+          "osti_id": 17431421,
+          "media_title": "",
+          "media_source": "ELINK_2_API",
+          "date_added": "2026-12-07T17:54:16.667+00:00",
+          "date_updated": "2026-12-07T17:54:17.768+00:00",
+          "files": [
+            {
+              "media_file_id": 14520828,
+              "media_id": 3722689,
+              "revision": 1,
+              "media_type": "O",
+              "url": "https://labkey.ornl.gov/labkey/APPL/Rush/PUBLIC_DATA/Study_2_PtLecRLK1_Mediated_Poplar_Ectomycorrhizal_Interactions_CBI/project-begin.view?",
+              "date_file_added": "2026-12-07T17:54:16.697+00:00",
+              "date_file_updated": "2026-12-07T17:54:17.756+00:00"
+            }
+          ]
+        }
+      ],
+      "product_type": "DA",
+      "dataset_url": "https://labkey.ornl.gov/labkey/APPL/Rush/PUBLIC_DATA/Study_2_PtLecRLK1_Mediated_Poplar_Ectomycorrhizal_Interactions_CBI/project-begin.view?",
+      "active": true,
+      "species": [
+        {
+          "scientificName": "Populus tremula",
+          "NCBITaxID": 113636
+        },
+        {
+          "scientificName": "Populus alba",
+          "NCBITaxID": 43335
+        }
+      ]
+    },
+    {
+      "brc": "CBI",
+      "title": "Fungal Community Interactions in Transgenic Poplar",
+      "description": "This study evaluated the phenotypic responses of wild-type and PtLecRLK1-overexpressing Populus tremula \u00d7 alba to fungal treatments involving ectomycorrhizal fungi and dark septate endophytes. Longitudinal phenotyping was conducted during a 34-day establishment phase and a 61-day regrowth phase to characterize host genotype and fungal community influences on plant performance.",
+      "abstract": "This study evaluated the phenotypic responses of wild-type and PtLecRLK1-overexpressing Populus tremula \u00d7 alba to fungal treatments involving ectomycorrhizal fungi and dark septate endophytes. Longitudinal phenotyping was conducted during a 34-day establishment phase and a 61-day regrowth phase to characterize host genotype and fungal community influences on plant performance.",
+      "date": "2026-12-07",
+      "identifier": "https://www.osti.gov/biblio/17431423",
+      "bibliographicCitation": "https://doi.org/10.25983/CBI/17431423",
+      "keywords": [
+        "CBI"
+      ],
+      "topic": [
+        "Biomass & Feedstock"
+      ],
+      "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
+      "creator": [
+        {
+          "name": "Tom\u00e1s Allen Rush*",
+          "primaryContact": true,
+          "individual_roles": [
+            "FirstAuthor"
+          ]
+        },
+        {
+          "name": "Jin-Gui Chen",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "John Lagergren",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        }
+      ],
+      "funding": [
+        {
+          "fundingOrganization": {
+            "organizationName": "USDOE Office of Science (SC), Biological and Environmental Research (BER)"
+          },
+          "awardNumber": "AC05-00OR22725"
+        }
+      ],
+      "relatedItem": [],
+      "media": [
+        {
+          "media_id": 3722690,
+          "revision": 1,
+          "osti_id": 17431423,
+          "media_title": "",
+          "media_source": "ELINK_2_API",
+          "date_added": "2026-12-07T18:03:05.214+00:00",
+          "date_updated": "2026-12-07T18:03:06.064+00:00",
+          "files": [
+            {
+              "media_file_id": 14520829,
+              "media_id": 3722690,
+              "revision": 1,
+              "media_type": "O",
+              "url": "https://labkey.ornl.gov/labkey/APPL/Rush/PUBLIC_DATA/47_2024.09.24_CBI.011_Rush_Poplar/project-begin.view?~",
+              "date_file_added": "2026-12-07T18:03:05.240+00:00",
+              "date_file_updated": "2026-12-07T18:03:06.054+00:00"
+            }
+          ]
+        }
+      ],
+      "product_type": "DA",
+      "dataset_url": "https://labkey.ornl.gov/labkey/APPL/Rush/PUBLIC_DATA/47_2024.09.24_CBI.011_Rush_Poplar/project-begin.view?~",
+      "active": true
+    },
+    {
+      "brc": "CBI",
+      "title": "Fungal Symbiosis in Transgenic Switchgrass (Study 4)",
+      "description": "This study investigated plant\u2013fungus interactions in wild-type switchgrass (Panicum virgatum) and four PtLecRLK1 overexpression lines (5007, 5012, 5016, and 5031). Plants were inoculated with ectomycorrhizal fungi and fungal endophytes to characterize genotype-dependent responses in plant growth, morphology, and photosynthetic performance.",
+      "abstract": "This study investigated plant\u2013fungus interactions in wild-type switchgrass (Panicum virgatum) and four PtLecRLK1 overexpression lines (5007, 5012, 5016, and 5031). Plants were inoculated with ectomycorrhizal fungi and fungal endophytes to characterize genotype-dependent responses in plant growth, morphology, and photosynthetic performance.",
+      "date": "2026-12-07",
+      "identifier": "https://www.osti.gov/biblio/17431424",
+      "bibliographicCitation": "https://doi.org/10.25983/CBI/17431424",
+      "keywords": [
+        "Panicum virgatum",
+        "switchgrass",
+        "PtLecRLK1",
+        "transgenic plants",
+        "ectomycorrhizal fungi",
+        "fungal endophytes",
+        "CBI"
+      ],
+      "topic": [
+        "Biomass & Feedstock"
+      ],
+      "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
+      "creator": [
+        {
+          "name": "Tom\u00e1s Allen Rush*",
+          "primaryContact": true,
+          "individual_roles": [
+            "FirstAuthor"
+          ]
+        },
+        {
+          "name": "Jin-Gui Chen",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "John Lagergren",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        }
+      ],
+      "funding": [
+        {
+          "fundingOrganization": {
+            "organizationName": "USDOE Office of Science (SC), Biological and Environmental Research (BER)"
+          },
+          "awardNumber": "AC05-00OR22725"
+        }
+      ],
+      "relatedItem": [],
+      "media": [
+        {
+          "media_id": 3722691,
+          "revision": 1,
+          "osti_id": 17431424,
+          "media_title": "",
+          "media_source": "ELINK_2_API",
+          "date_added": "2026-12-07T18:07:31.168+00:00",
+          "date_updated": "2026-12-07T18:07:32.216+00:00",
+          "files": [
+            {
+              "media_file_id": 14520830,
+              "media_id": 3722691,
+              "revision": 1,
+              "media_type": "O",
+              "url": "https://labkey.ornl.gov/labkey/APPL/Rush/PUBLIC_DATA/48_2024.10.11_CBI.0013_Rush_Switchgrass/project-begin.view?",
+              "date_file_added": "2026-12-07T18:07:31.183+00:00",
+              "date_file_updated": "2026-12-07T18:07:32.210+00:00"
+            }
+          ]
+        }
+      ],
+      "product_type": "DA",
+      "dataset_url": "https://labkey.ornl.gov/labkey/APPL/Rush/PUBLIC_DATA/48_2024.10.11_CBI.0013_Rush_Switchgrass/project-begin.view?",
+      "active": true,
+      "species": [
+        {
+          "scientificName": "Panicum virgatum",
+          "NCBITaxID": 38727
+        }
+      ]
+    },
+    {
+      "brc": "CBI",
+      "title": "Comparative Ectomycorrhizal Interactions Across Populus Species",
+      "description": "This study examined variation in phenotypic responses to five ectomycorrhizal fungal species across six genotypes representing fivePopulusspecies:P. koreana,P. ussuriensis,P. nigra,P. trichocarpa, andP. deltoides. Automated longitudinal phenotyping was used to characterize host genetic diversity and species-specific responses to fungal inoculation.",
+      "abstract": "This study examined variation in phenotypic responses to five ectomycorrhizal fungal species across six genotypes representing fivePopulusspecies:P. koreana,P. ussuriensis,P. nigra,P. trichocarpa, andP. deltoides. Automated longitudinal phenotyping was used to characterize host genetic diversity and species-specific responses to fungal inoculation.",
+      "date": "2026-12-07",
+      "identifier": "https://www.osti.gov/biblio/17431425",
+      "bibliographicCitation": "https://doi.org/10.25983/CBI/17431425",
+      "keywords": [
+        "Populus",
+        "host genetic diversity",
+        "interspecific variation",
+        "ectomycorrhizal fungi",
+        "host\u2013fungus interactions",
+        "comparative phenomics",
+        "CBI"
+      ],
+      "topic": [
+        "Biomass & Feedstock"
+      ],
+      "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
+      "creator": [
+        {
+          "name": "Tom\u00e1s Allen Rush*, Jin-Gui Chen,John Lagergren",
+          "primaryContact": true,
+          "individual_roles": [
+            "FirstAuthor"
+          ]
+        }
+      ],
+      "funding": [
+        {
+          "fundingOrganization": {
+            "organizationName": "USDOE Office of Science (SC), Biological and Environmental Research (BER)"
+          },
+          "awardNumber": "AC05-00OR22725"
+        }
+      ],
+      "relatedItem": [],
+      "media": [
+        {
+          "media_id": 3722692,
+          "revision": 1,
+          "osti_id": 17431425,
+          "media_title": "",
+          "media_source": "ELINK_2_API",
+          "date_added": "2026-12-07T18:10:08.160+00:00",
+          "date_updated": "2026-12-07T18:10:08.362+00:00",
+          "files": [
+            {
+              "media_file_id": 14520831,
+              "media_id": 3722692,
+              "revision": 1,
+              "media_type": "O",
+              "url": "https://labkey.ornl.gov/labkey/APPL/Rush/PUBLIC_DATA/49_2024.12.11_CBI.0014_Rush_Poplar/project-begin.view?",
+              "date_file_added": "2026-12-07T18:10:08.175+00:00",
+              "date_file_updated": "2026-12-07T18:10:08.354+00:00"
+            }
+          ]
+        }
+      ],
+      "product_type": "DA",
+      "dataset_url": "https://labkey.ornl.gov/labkey/APPL/Rush/PUBLIC_DATA/49_2024.12.11_CBI.0014_Rush_Poplar/project-begin.view?",
+      "active": true,
+      "species": [
+        {
+          "scientificName": "Populus",
+          "NCBITaxID": 3689
         }
       ]
     }
