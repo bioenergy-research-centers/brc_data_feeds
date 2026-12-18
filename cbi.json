@@ -41463,91 +41463,171 @@
     },
     {
       "brc": "CBI",
-      "date": "2026-03-20",
       "title": "Identifying_genotype_specific_architectural_traits_and_microbiome_communities_within_switchgrass_root_systems",
-      "active": false,
+      "description": "Genotype contrasts in field-grown switchgrass root system architecture and soil carbon",
+      "abstract": "Genotype contrasts in field-grown switchgrass root system architecture and soil carbon",
+      "date": "2026-03-20",
+      "identifier": "https://www.osti.gov/biblio/3023766",
+      "bibliographicCitation": "https://doi.org/10.25983/CBI/3023766",
+      "keywords": [
+        "Bioenergy Crop",
+        "Harvest position",
+        "Panicum virgatum",
+        "Switchgrass",
+        "Perennial grass",
+        "Roots",
+        "Soil Organic matter",
+        "Mineral-associated organic matter",
+        "CBI"
+      ],
+      "topic": [
+        "Biomass & Feedstock"
+      ],
+      "country_publication_code": "US",
+      "languages": [
+        "English"
+      ],
       "creator": [
         {
           "name": "Jeremy B. Jewell",
-          "primaryContact": true
-        },
-        {
-          "name": "Ndenum Suzzy Shitta",
-          "primaryContact": false
+          "primaryContact": true,
+          "individual_roles": [
+            "FirstAuthor"
+          ]
         },
         {
           "name": "Thomas Pendergast IV",
-          "primaryContact": false
-        },
-        {
-          "name": "Fiona Wacera Wahinya",
-          "primaryContact": false
-        },
-        {
-          "name": "Philip Brailey-Crane",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Dawn M. Klingeman",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
-          "name": "Kris Hawkins",
-          "primaryContact": false
+          "name": "Ndenum Suzzy Shitta",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
-          "name": "Erin Van Berkel",
-          "primaryContact": false
+          "name": "Fiona Wacera Wahinya",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
+        },
+        {
+          "name": "Jeffrey L Bennetzen",
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Larry York",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Melissa A. Cregger",
-          "primaryContact": false
-        },
-        {
-          "name": "Tom\u00e1s Allen Rush",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Katrien M. Devos",
-          "primaryContact": false
-        },
-        {
-          "name": "Jeffrey L. Bennetzen",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         },
         {
           "name": "Laura E. Bartley",
-          "primaryContact": false
+          "primaryContact": false,
+          "individual_roles": [
+            "ContributingAuthor"
+          ]
         }
       ],
       "funding": [
         {
-          "awardNumber": "AC05-00OR22725",
           "fundingOrganization": {
             "organizationName": "USDOE Office of Science (SC), Biological and Environmental Research (BER)"
-          }
+          },
+          "awardNumber": "AC05-00OR22725"
         }
       ],
-      "keywords": [
-        "Arbuscular Mycorrhizal Fungi",
-        "Bioenergy Crop",
-        "Fungal Diversity",
-        "Harvest Position",
-        "Microbiome",
-        "Perennial Roots",
-        "Root-Associated Microbes",
-        "CBI"
-      ],
-      "identifier": "https://www.osti.gov/biblio/3023766",
-      "dataset_url": "https://labkey.ornl.gov/labkey/CBI/Bartley/PUBLIC_DATA/Identifying_genotype_specific_architectural_traits_and_microbiome_communities_within_switchgrass_root_systems/project-begin.view?",
       "relatedItem": [],
-      "bibliographicCitation": "https://doi.org/10.25983/CBI/3023766",
-      "topic": [
-        "Unknown"
+      "media": [
+        {
+          "media_id": 2302054,
+          "revision": 1,
+          "osti_id": 3023766,
+          "document_page_count": 0,
+          "mime_type": "text/html",
+          "media_source": "ELINK_2_API",
+          "date_added": "2026-03-20T18:08:45.047+00:00",
+          "date_updated": "2026-03-20T18:08:48.136+00:00",
+          "files": [
+            {
+              "media_file_id": 12488466,
+              "media_id": 2302054,
+              "revision": 1,
+              "media_type": "O",
+              "url": "https://labkey.ornl.gov/labkey/CBI/Bartley/PUBLIC_DATA/Identifying_genotype_specific_architectural_traits_and_microbiome_communities_within_switchgrass_root_systems/project-begin.view?",
+              "mime_type": "text/html",
+              "duration_seconds": 0,
+              "subtitle_tracks": 0,
+              "video_tracks": 0,
+              "date_file_added": "2026-03-20T18:08:45.080+00:00",
+              "date_file_updated": "2026-03-20T18:08:47.360+00:00"
+            },
+            {
+              "media_file_id": 12488467,
+              "media_id": 2302054,
+              "checksum": "eb93fcfccf2bbb4a4fb09ae78c5016a2967aca7b853a143ac23a607c9af57294",
+              "revision": 1,
+              "parent_media_file_id": 12488466,
+              "media_type": "C",
+              "mime_type": "text/html",
+              "document_page_count": 0,
+              "pdf_version": "1.7",
+              "pdfa_conformance": "B",
+              "pdfa_part": "2",
+              "date_file_added": "2026-03-20T18:08:47.340+00:00",
+              "date_file_updated": "2026-03-20T18:08:48.134+00:00"
+            },
+            {
+              "media_file_id": 12488468,
+              "media_id": 2302054,
+              "revision": 1,
+              "parent_media_file_id": 12488467,
+              "media_type": "T",
+              "mime_type": "text/plain",
+              "date_file_added": "2026-03-20T18:08:48.129+00:00",
+              "date_file_updated": "2026-03-20T18:08:48.129+00:00"
+            }
+          ]
+        }
+      ],
+      "product_type": "DA",
+      "dataset_url": "https://labkey.ornl.gov/labkey/CBI/Bartley/PUBLIC_DATA/Identifying_genotype_specific_architectural_traits_and_microbiome_communities_within_switchgrass_root_systems/project-begin.view?",
+      "active": true,
+      "species": [
+        {
+          "scientificName": "Panicum virgatum",
+          "NCBITaxID": 38727
+        }
       ]
     },
     {
