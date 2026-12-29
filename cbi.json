@@ -13607,7 +13607,13 @@
       ],
       "product_type": "JA",
       "dataset_url": "https://www.osti.gov/biblio/1626951",
-      "active": false
+      "active": false,
+      "species": [
+        {
+          "scientificName": "Salix",
+          "NCBITaxID": 40685
+        }
+      ]
     },
     {
       "brc": "CBI",
